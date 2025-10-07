@@ -1,0 +1,190 @@
+﻿/*--------------main---------------*/
+/* --- Bố Cục Trang Giỏ Hàng Tổng Thể --- */
+.shopping-cart-page {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+    gap: 20px;
+    /* Đảm bảo nội dung không bị dính vào header */
+    min-height: 500px;
+}
+
+.cart-container {
+    flex: 3; /* Chiếm khoảng 65-70% chiều rộng */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.cart-summary {
+    flex: 1; /* Chiếm khoảng 30-35% chiều rộng */
+    min-width: 250px;
+}
+
+.cart-container h1 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.cart-container hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+/* --- Style cho Từng Sản Phẩm (Cart Item) --- */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    /* Dùng hr trong HTML để ngăn cách */
+    color: black;
+}
+
+.item-details {
+    display: flex;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+.item-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    color: #111;
+}
+
+.item-name {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: black;
+}
+
+.item-status {
+    color: #007600; /* Màu xanh 'In Stock' */
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.item-gift-option {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #565959;
+}
+
+    .item-gift-option a {
+        color: #007185; /* Màu xanh link */
+    }
+
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #007185;
+}
+
+    .item-actions span {
+        color: #007185;
+    }
+
+.quantity-control {
+    color: #111;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.quantity-select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f0f2f2;
+    margin-left: 5px;
+}
+
+/* --- Cột Giá (Price Column) --- */
+.item-price-section {
+    width: 100px;
+    text-align: right;
+    color: black;
+}
+
+.item-subtotal-display {
+    font-weight: bold;
+    font-size: 16px;
+    color: #B12704; /* Màu đỏ đậm cho giá */
+}
+
+/* --- Thanh Subtotal ở cuối giỏ hàng --- */
+.subtotal-bar {
+    text-align: right;
+    padding: 10px 0;
+    font-size: 18px;
+    color: #111;
+}
+
+    .subtotal-bar strong {
+        font-size: 20px;
+        color: #111;
+    }
+
+/* --- Cột Tóm Tắt Đơn Hàng (Cart Summary Sidebar) --- */
+.summary-box {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+    .summary-box p {
+        font-size: 18px;
+        margin-bottom: 15px;
+        color: #111;
+    }
+
+    .summary-box strong {
+        color: #B12704;
+    }
+
+.checkout-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #f7a052; /* Màu cam Amazon */
+    color: #111;
+    border: 1px solid #f08804;
+    border-radius: 5px;
+    font-size: 14px;
+    /* Giữ nguyên không có hiệu ứng hover */
+}
+
+.cart-recommendations h2, .cart-summary h3 {
+    font-size: 20px;
+    font-weight: 400;
+    color: #111;
+    margin-top: 30px;
+}
+
+/* Responsive cơ bản */
+@media (max-width: 900px) {
+    .shopping-cart-page {
+        flex-direction: column; /* Chuyển sang 1 cột trên màn hình nhỏ */
+    }
+
+    .cart-summary {
+        min-width: unset;
+    }
+}

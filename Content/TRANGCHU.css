@@ -1,0 +1,334 @@
+﻿/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+     /* Đặt màu chữ mặc định trắng cho header và footer */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    background-color: #eaeded; /* Màu nền xám nhạt giống Amazon */
+}
+
+/* --- HEADER - Thanh Điều Hướng Trên Cùng (Top Nav) --- */
+.header {
+    background-color: #131921; /* Màu nền xanh đậm của Amazon */
+    padding-bottom: 5px;
+    color: white; /* Màu chữ trắng */
+}
+
+.header-col-12 {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px 15px 5px 15px;
+    gap: 10px;
+}
+
+    .header-col-12 > div {
+        /* Đảm bảo các mục đều có padding/margin để dễ click */
+        padding: 5px 5px;
+        border: 1px solid transparent; /* Tạo đường viền trong suốt để chống dịch chuyển khi hover */
+        cursor: pointer;
+        font-size: 13px;
+        line-height: 1;
+    }
+
+        .header-col-12 > div:hover {
+            border: 1px solid white; /* Hiệu ứng hover Amazon */
+            border-radius: 3px;
+        }
+
+/* Logo */
+.logo-col-1 {
+    padding: 0; /* Đặt lại padding */
+    margin-right: 10px;
+}
+
+    .logo-col-1:hover {
+        border: none; /* Không có border hover cho logo */
+    }
+
+    .logo-col-1 .img {
+        width: 100px; /* Kích thước logo */
+        height: auto;
+        display: block;
+    }
+
+/* Deliver */
+.deliver {
+    font-size: 12px;
+    margin-right: 15px;
+}
+
+/* Search Bar (Thanh tìm kiếm) */
+.but-col-md-6 {
+    display: flex;
+    flex-grow: 1; /* Cho phép thanh tìm kiếm chiếm hết không gian còn lại */
+    max-width: 700px;
+}
+
+.input-search {
+    flex-grow: 1;
+    display: flex;
+}
+
+    .input-search input {
+        width: 100%;
+        padding: 8px 10px;
+        border: none;
+        border-radius: 4px 0 0 4px;
+        font-size: 15px;
+        color: #111; /* Đặt màu chữ đen cho input */
+    }
+
+.button-search {
+    width: 45px;
+}
+
+    .button-search button {
+        height: 100%;
+        width: 100%;
+        background-color: #febd69; /* Màu nút tìm kiếm vàng */
+        border: none;
+        border-radius: 0 4px 4px 0;
+        cursor: pointer;
+        color: #111;
+    }
+
+        .button-search button i {
+            color: #111;
+        }
+
+/* Ngôn ngữ, Đăng nhập, Đơn hàng */
+.header-col-12 > div:nth-child(5) {
+    /* Ngôn ngữ */
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+.header-col-12 > div:nth-child(6) {
+    /* Hello, sign in */
+    line-height: 1.2;
+}
+
+    .header-col-12 > div:nth-child(6) div {
+        font-size: 12px;
+    }
+
+    .header-col-12 > div:nth-child(6) span {
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+.header-col-12 > div:nth-child(8) {
+    /* Cart */
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+    position: relative;
+    padding-bottom: 0;
+}
+
+    .header-col-12 > div:nth-child(8) div {
+        font-size: 24px;
+    }
+
+    .header-col-12 > div:nth-child(8) span {
+        font-weight: bold;
+    }
+
+/* --- Sub-Navigation Bar (Thanh Menu Dưới) --- */
+.header > div:nth-child(2) {
+    background-color: #232f3e; /* Màu xanh đen */
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 15px;
+}
+
+    .header > div:nth-child(2) > div {
+        padding: 5px 5px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+        .header > div:nth-child(2) > div:hover {
+            border: 1px solid white;
+            border-radius: 3px;
+        }
+
+    .header > div:nth-child(2) button {
+        background-color: transparent;
+        border: none;
+        color: white;
+        font-weight: bold;
+        font-size: 14px;
+        padding: 0;
+        cursor: pointer;
+    }
+
+/* Menu All */
+#menu {
+    position: absolute;
+    z-index: 10;
+    list-style: none;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    top: 90px; /* Điều chỉnh vị trí */
+    left: 15px;
+}
+
+    #menu a {
+        color: #111;
+        padding: 5px 0;
+        display: block;
+    }
+
+
+
+
+ 
+
+
+/* --- FOOTER - Chân Trang --- */
+.amazon-footer {
+    background-color: #232f3e; /* Màu nền xanh đen */
+    color: #ddd;
+    padding: 40px 0;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    /* Chia làm 7 cột cho footer chi tiết */
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    padding: 0 15px;
+}
+
+.footer-col {
+    padding: 10px 5px;
+    min-width: 120px;
+}
+
+    .footer-col h4 {
+        color: #ddd; /* Tiêu đề màu xám sáng */
+        font-weight: bold;
+        margin-bottom: 2px;
+        line-height: 1.2;
+    }
+
+    .footer-col p {
+        color: #999; /* Mô tả màu xám tối hơn */
+        margin-bottom: 15px;
+        line-height: 1.2;
+        cursor: pointer;
+    }
+
+        .footer-col p:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+
+
+
+
+
+/* --- CSS MỚI cho Nút Tăng/Giảm Số Lượng --- */
+
+.quantity-control-v2 {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #111;
+}
+
+.quantity-input-group {
+    display: flex;
+    margin-left: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    overflow: hidden; /* Giúp các thành phần dính vào nhau */
+}
+
+.quantity-btn {
+    width: 25px;
+    height: 25px;
+    background-color: #f0f2f2; /* Màu nền xám nhạt */
+    border: none;
+    color: #111;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    /* Loại bỏ border/box-shadow khi focus */
+    outline: none;
+}
+
+.quantity-input {
+    width: 40px; /* Độ rộng của ô nhập */
+    height: 25px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    padding: 0 2px;
+    color: #111;
+    /* Loại bỏ mũi tên mặc định của input type="number" */
+    -moz-appearance: textfield;
+}
+
+    .quantity-input::-webkit-outer-spin-button,
+    .quantity-input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+
+/* Loại bỏ CSS cũ cho select nếu còn */
+.quantity-select {
+    display: none; /* Ẩn cái cũ đi nếu bạn muốn giữ lại code cũ */
+}
+
+
+/* --- Responsive (Tùy chọn) --- */
+@media (max-width: 1100px) {
+    .but-col-md-6 {
+        max-width: 500px; /* Giảm chiều rộng thanh tìm kiếm trên màn hình nhỏ */
+    }
+}
+
+@media (max-width: 768px) {
+    .header-col-12 > div:not(.logo-col-1):not(.but-col-md-6):not(:nth-child(8)) {
+        /* Ẩn các mục Ngôn ngữ, Deliver, Sign In, Returns trên màn hình nhỏ */
+        display: none;
+    }
+
+    .footer-container {
+        /* Đổi sang 3 cột trên màn hình nhỏ hơn */
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        /* Đổi sang 2 cột trên màn hình di động */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

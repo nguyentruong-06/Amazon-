@@ -1,0 +1,107 @@
+﻿@{
+    Layout = "~/Views/Shared/TRANGCHU.cshtml";
+}
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title></title>
+    <script src="~/Scripts/TRANGCHU.js"></script>
+    <link rel="stylesheet" type="text/css" href="~/Content/CSS-TRANGCHU.css" />
+</head>
+<body>
+    <main class="shopping-cart-page">
+        <div class="cart-container">
+            <h1>Shopping Cart</h1>
+            <hr>
+            <div class="cart-item" data-price="109.99">
+                <div class="item-details">
+                    <img src="https://m.media-amazon.com/images/I/71hDJ1-ZR3L._AC_SY500_.jpg" alt="Tommy Hilfiger" class="item-image">
+                    <div class="item-info">
+                        <p class="item-name">Tommy Hilfiger Women's Leather Shoulder Bag with Removable Crossbody Strap</p>
+                        <p class="item-status">In Stock</p>
+                        <p class="item-gift-option">
+                            <input type="checkbox" id="gift1">
+                            <label for="gift1">This is a gift <a href="#">Learn more</a></label>
+                        </p>
+                        <div class="item-actions">
+                            <div class="quantity-control-v2">
+                                <label>Qty:</label>
+                                <div class="quantity-input-group">
+                                    <button class="quantity-btn minus-btn" onclick="changeQuantity(this, -1)">-</button>
+                                    <input type="number" class="quantity-input" value="1" min="1" onchange="updateItemTotal(this)" onkeyup="updateItemTotal(this)">
+                                    <button class="quantity-btn plus-btn" onclick="changeQuantity(this, 1)">+</button>
+                                </div>
+                            </div>
+                            <span class="delete-btn">| Delete</span>
+                            <span class="save-btn">| Save for later</span>
+                            <span class="compare-btn">| Compare with similar items</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="unit-price" hidden>109.99</span>
+                    <p class="item-subtotal-display">$<span class="item-subtotal">109.99</span></p>
+                </div>
+            </div>
+            <hr>
+
+            <div class="cart-item" data-price="39.99">
+                <div class="item-details">
+                    <img src="https://m.media-amazon.com/images/I/61isGhWXhQL._AC_SY395_.jpg" alt="Sam Edelman Pumps" class="item-image">
+                    <div class="item-info">
+                        <p class="item-name">Sam Edelman Women's Rosa Faux Leather Pump, Capelli Blue</p>
+                        <p class="item-status">In Stock</p>
+                        <p class="item-gift-option">
+                            <input type="checkbox" id="gift2">
+                            <label for="gift2">This is a gift <a href="#">Learn more</a></label>
+                        </p>
+                        <div class="item-actions">
+                            <div class="quantity-control-v2">
+                                <label>Qty:</label>
+                                <div class="quantity-input-group">
+                                    <button class="quantity-btn minus-btn" onclick="changeQuantity(this, -1)">-</button>
+                                    <input type="number" class="quantity-input" value="1" min="1" onchange="updateItemTotal(this)" onkeyup="updateItemTotal(this)">
+                                    <button class="quantity-btn plus-btn" onclick="changeQuantity(this, 1)">+</button>
+                                </div>
+                            </div>
+                            <span class="delete-btn">| Delete</span>
+                            <span class="save-btn">| Save for later</span>
+                            <span class="compare-btn">| Compare with similar items</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="unit-price" hidden>39.99</span>
+                    <p class="item-subtotal-display">$<span class="item-subtotal">79.98</span></p>
+                </div>
+            </div>
+            <hr>
+
+            <div class="subtotal-bar">
+                Subtotal (<span id="total-items">3</span> items): $<strong id="cart-grand-total">189.97</strong>
+            </div>
+
+            <div class="cart-recommendations">
+                <h2>Your Items</h2>
+            </div>
+
+        </div>
+
+        <aside class="cart-summary">
+            <div class="summary-box">
+                <p>Subtotal (<span id="summary-total-items">3</span> items): $<strong id="summary-grand-total">189.97</strong></p>
+                <button class="checkout-btn">Proceed to checkout</button>
+            </div>
+
+            <h3>Popular items with this purchase</h3>
+            <div class="popular-items">
+            </div>
+        </aside>
+    </main>
+</body>
+</html>
+
